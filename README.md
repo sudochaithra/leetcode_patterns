@@ -13,7 +13,7 @@ Every problem follows the same template:
 3. **Data structure and algorithm**
 4. **Concept and complexity** (time and space)
 5. **Solution**
-Each topic folder also ends with an **Application** problem, where the same pattern shows up in a real-world setting.
+<BR>Each topic folder also ends with an **Application** problem, where the same pattern shows up in a real-world setting.<BR>
  
 <TT>˗ˏˋ ★ ˎˊ˗TOPICS</TT>
  
