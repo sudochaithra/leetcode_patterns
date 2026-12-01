@@ -20,6 +20,7 @@ Every problem follows the same template:
 | Topic | Problems | Core tools |
 |---|---|---|
 | [Contains Duplicates](./contains-duplicates) | 217, 219, 220, 182 | hash set, sliding window, ordered set, bucketing |
+| [Stacks](./stacks) | 225, 1381, 155, 895, 1472 | queue rotation, lazy propagation, parallel min stack, frequency buckets |
 
 <TT>˗ˏˋ ★ ˎˊ˗LANGUAGES</TT>
 C++ for most problems, SQL for database problems.
